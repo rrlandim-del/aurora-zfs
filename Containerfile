@@ -60,7 +60,7 @@ RUN --mount=type=bind,from=ctx,source=/,target=/ctx \
 RUN --mount=type=bind,from=ctx,source=/,target=/ctx \
 dnf5 install -y  \
       /ctx/texlive-dummy-*.rpm \
-      kile okular
+      kile okular rclone inotify-tools python3-pyqt6
 RUN dnf5 clean all && \
     rm -rf /run/dnf /var/lib/dnf/repos /var/lib/rpm-state /run/selinux-policy /var/lib/pcp /tmp/* \
     /var/cache/* /var/log/* /var/lib/dnf/*
